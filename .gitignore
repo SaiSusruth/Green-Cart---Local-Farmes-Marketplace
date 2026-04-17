@@ -1,0 +1,22 @@
+# Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+
+# Build
+build/
+bin/
+
+# Compiled classes
+src/main/webapp/WEB-INF/classes/
+
+# Tomcat
+Servers/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
